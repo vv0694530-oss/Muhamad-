@@ -1,0 +1,6 @@
+{
+  "name": "Russia Language and Information",
+  "description": "بەرنامەیەکی ناوازە و گشتگیر بۆ زانیاری دەربارەی وڵاتی ڕووسیا و فێربوونی زمانی ڕووسی بە زمانى شیرینی کوردی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
